@@ -1,4 +1,4 @@
-<img src="https://giolt.com/banner.svg" height="200" />
+<img src="https://giolt.com/logo.svg" height="200" />
 
 [Website](https://giolt.com) &middot;
 [GitHub](https://github.com/withgiolt) &middot;
