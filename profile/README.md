@@ -3,4 +3,4 @@
 [Website](https://giolt.com) &middot;
 [GitHub](https://github.com/withgiolt) &middot;
 [Instagram](https://instagram.com/withgiolt) &middot;
-[Facebook](https://facebook.com/withgiolt)
+[X](https://x.com/withgiolt)
